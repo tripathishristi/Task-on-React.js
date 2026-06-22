@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Roboto", sans-serif;
+  background: black;
+  
+    
+  background-size: 20px 50px, 100px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: rgb(18, 17, 68);
+  text-shadow: 1px 1px 2px rgb(255, 255, 255);
+  -webkit-text-stroke: 1px rgb(0, 0, 0);
+  font-family: monospace;
+  background-blend-mode: color-burn;
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+
+
+.clock-container {
+  padding: 20px;
+  border-radius: 50%;
+  background-color: rgb(125, 130, 148);
+  background-size: 3px 5px;
+  box-shadow: inset 5px 5px 5px rgb(0, 0, 0), inset -5px -5px 5px rgb(0, 0, 0);
+  height: 250px;
+  width: 250px;
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  align-items: center;
+  text-align: center;
+}
+.cover {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  width: 90%;
+  height: 90%;
+  box-shadow: inset 5px 5px rgb(5, 5, 5), inset -5px -5px rgb(5, 5, 5);
+  background-color: rgba(0, 2, 10, 0.363);
+ 
+  opacity: 0.3;
+  border-radius: 50%;
+}
+.date {
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.time {
+  padding: 10px 0;
+  border-radius: 30px;
+  background: rgb(0, 0, 69);
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 900;
+  text-shadow: 1px 1px 2px rgb(91, 109, 161);
+  -webkit-text-stroke: 1px rgb(0, 0, 0);
+  box-shadow: 3px 5px 5px rgb(5, 5, 5);
+}
+.secs {
+  font-size: 1rem;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.summary {
+  margin-top: 20px;
+}
+
+.summary h3 {
+  margin: 10px 0;
+}
+
+ul {
+  margin-top: 20px;
+}
+
+li {
+  list-style: none;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.profile-card {
+  width: 300px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #4cafef;
+}
+
+.profile-name {
+  font-size: 1.5rem;
+  margin: 10px 0 5px;
+}
+
+.profile-role {
+  color: #777;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.profile-description {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.profile-social {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.social-link {
+  font-size: 1.2rem;
+  color: #4cafef;
+  transition: color 0.3s ease;
+}
+
+.social-link:hover {
+  color: #0077cc;
+}
+progress-container {
+ width: 100%;
+ background-color: #e0e0de;
+ border-radius: 25px;
+}
+progress-bar {
+ height: 25px;
+ background-color: #6a1b9a;
+ text-align: right;
+ padding-right: 10px;
+ line-height: 25px;
+ color: white;
+ border-radius: 25px;
+}
